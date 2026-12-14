@@ -1,5 +1,7 @@
 # Poker night ledger
 
+**Live:** https://phteeve.github.io/poker-ledger/
+
 A phone-first app for home poker games. Track every buy-in and rebuy, enter each player's cash-out at the end, check that the money balances, and get the fewest Interac e-Transfers that settle everyone up.
 
 ## What it does
@@ -30,7 +32,7 @@ npm test         # unit tests for the ledger and settle-up logic
 npm run build    # type-check and build to dist/
 ```
 
-`dist/` is a static site with relative paths, so it can be hosted anywhere (Netlify, Vercel, Cloudflare Pages, or GitHub Pages).
+Every push to `main` runs the tests, builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`). `dist/` uses relative paths, so it can also be hosted anywhere else.
 
 ## Layout
 
